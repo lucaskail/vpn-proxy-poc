@@ -55,6 +55,4 @@ The container uses `network_mode: host`, which means it shares the host's networ
 nginx is configured with the `stream` module for raw TCP proxying (as opposed to HTTP), which is required for Oracle DB connections.
 
 ## Notes
-
-- `.env` contains sensitive host information — do not commit it to version control.
 - nginx resolves the `DB_HOST` hostname at startup. If the DNS record changes, restart the container.
